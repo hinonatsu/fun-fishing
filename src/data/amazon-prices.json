@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T07:00:08.141Z",
+  "updatedAt": "2026-12-10T10:41:44.693Z",
   "products": {
     "rod-3-300": {
       "asin": "B06Y5DCTZD",
@@ -8,7 +8,7 @@
       "status": "blocked",
       "price": 11176,
       "fetchedAt": "2026-11-20T03:21:20.731Z",
-      "attemptedAt": "2026-12-09T06:52:12.603Z",
+      "attemptedAt": "2026-12-10T10:36:28.450Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "rod-2-300": {
@@ -17,7 +17,7 @@
       "status": "blocked",
       "price": 10236,
       "fetchedAt": "2026-12-02T17:48:48.858Z",
-      "attemptedAt": "2026-12-09T06:52:17.748Z",
+      "attemptedAt": "2026-12-10T10:36:33.512Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "reel-cf2500": {
@@ -26,17 +26,17 @@
       "status": "blocked",
       "price": 4444,
       "fetchedAt": "2026-12-02T17:48:55.770Z",
-      "attemptedAt": "2026-12-09T06:52:22.890Z",
+      "attemptedAt": "2026-12-10T10:36:38.576Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "reel-2500": {
       "asin": "B01MTAC6LF",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 3880,
       "fetchedAt": "2026-12-02T17:49:02.727Z",
-      "attemptedAt": "2026-12-09T06:52:45.413Z",
-      "error": "Could not confirm the representative Tokyo delivery area"
+      "attemptedAt": "2026-12-10T10:36:43.641Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "line-3": {
       "asin": "B0BTH65BMH",
@@ -44,7 +44,7 @@
       "status": "blocked",
       "price": 1042,
       "fetchedAt": "2026-12-02T17:49:09.572Z",
-      "attemptedAt": "2026-12-09T06:52:50.583Z",
+      "attemptedAt": "2026-12-10T10:36:48.705Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "line-2": {
@@ -53,7 +53,7 @@
       "status": "blocked",
       "price": 1038,
       "fetchedAt": "2026-12-02T17:49:16.424Z",
-      "attemptedAt": "2026-12-09T06:52:55.725Z",
+      "attemptedAt": "2026-12-10T10:36:53.772Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "rig-6": {
@@ -62,7 +62,7 @@
       "status": "blocked",
       "price": 506,
       "fetchedAt": "2026-12-02T17:49:23.721Z",
-      "attemptedAt": "2026-12-09T06:53:00.872Z",
+      "attemptedAt": "2026-12-10T10:36:58.837Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "rig-8": {
@@ -71,7 +71,7 @@
       "status": "blocked",
       "price": 411,
       "fetchedAt": "2026-12-02T17:49:30.906Z",
-      "attemptedAt": "2026-12-09T06:53:06.016Z",
+      "attemptedAt": "2026-12-10T10:37:03.896Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "bait-amihime": {
@@ -80,7 +80,7 @@
       "status": "blocked",
       "price": 917,
       "fetchedAt": "2026-12-02T17:49:37.765Z",
-      "attemptedAt": "2026-12-09T06:53:11.160Z",
+      "attemptedAt": "2026-12-10T10:37:08.958Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "bucket-daiwa": {
@@ -89,7 +89,7 @@
       "status": "blocked",
       "price": 2341,
       "fetchedAt": "2026-12-02T17:49:44.666Z",
-      "attemptedAt": "2026-12-09T06:53:16.301Z",
+      "attemptedAt": "2026-12-10T10:37:14.020Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "safety-tokarau": {
@@ -98,7 +98,7 @@
       "status": "blocked",
       "price": 6400,
       "fetchedAt": "2026-12-02T17:49:51.600Z",
-      "attemptedAt": "2026-12-09T06:53:21.493Z",
+      "attemptedAt": "2026-12-10T10:37:19.083Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "basket-riseway-6": {
@@ -107,7 +107,7 @@
       "status": "blocked",
       "price": 559,
       "fetchedAt": "2026-12-02T17:49:58.474Z",
-      "attemptedAt": "2026-12-09T06:53:26.637Z",
+      "attemptedAt": "2026-12-10T10:37:24.144Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "basket-riseway-10": {
@@ -116,7 +116,7 @@
       "status": "blocked",
       "price": 803,
       "fetchedAt": "2026-12-02T17:50:05.381Z",
-      "attemptedAt": "2026-12-09T06:53:31.791Z",
+      "attemptedAt": "2026-12-10T10:37:29.208Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "bucket-risu-8": {
@@ -125,7 +125,7 @@
       "status": "blocked",
       "price": 891,
       "fetchedAt": "2026-12-02T17:50:12.258Z",
-      "attemptedAt": "2026-12-09T06:53:36.934Z",
+      "attemptedAt": "2026-12-10T10:37:34.271Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "egi-k-30-005": {
@@ -134,7 +134,7 @@
       "status": "blocked",
       "price": 1110,
       "fetchedAt": "2026-12-02T17:50:19.439Z",
-      "attemptedAt": "2026-12-09T06:53:42.073Z",
+      "attemptedAt": "2026-12-10T10:37:39.335Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "rod-lurenist-68ls": {
@@ -143,7 +143,7 @@
       "status": "blocked",
       "price": null,
       "fetchedAt": null,
-      "attemptedAt": "2026-12-09T06:53:47.218Z",
+      "attemptedAt": "2026-12-10T10:37:44.402Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "rod-lurenist-86ml": {
@@ -152,7 +152,7 @@
       "status": "blocked",
       "price": null,
       "fetchedAt": null,
-      "attemptedAt": "2026-12-09T06:53:52.361Z",
+      "attemptedAt": "2026-12-10T10:37:49.463Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "rod-lurenist-86m": {
@@ -161,7 +161,7 @@
       "status": "blocked",
       "price": null,
       "fetchedAt": null,
-      "attemptedAt": "2026-12-09T06:53:57.506Z",
+      "attemptedAt": "2026-12-10T10:37:54.527Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "rod-anazuri-m110": {
@@ -170,7 +170,7 @@
       "status": "blocked",
       "price": 5858,
       "fetchedAt": "2026-12-02T17:51:10.584Z",
-      "attemptedAt": "2026-12-09T06:54:02.652Z",
+      "attemptedAt": "2026-12-10T10:37:59.591Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "reel-crest-lt2500": {
@@ -179,7 +179,7 @@
       "status": "blocked",
       "price": null,
       "fetchedAt": null,
-      "attemptedAt": "2026-12-09T06:54:07.789Z",
+      "attemptedAt": "2026-12-10T10:38:04.653Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "reel-chinumaster90": {
@@ -188,7 +188,7 @@
       "status": "blocked",
       "price": 9343,
       "fetchedAt": "2026-12-02T17:51:32.169Z",
-      "attemptedAt": "2026-12-09T06:54:12.933Z",
+      "attemptedAt": "2026-12-10T10:38:09.715Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "line-pe-x8-08": {
@@ -197,7 +197,7 @@
       "status": "blocked",
       "price": 1263,
       "fetchedAt": "2026-12-02T17:51:39.363Z",
-      "attemptedAt": "2026-12-09T06:54:18.076Z",
+      "attemptedAt": "2026-12-10T10:38:14.777Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "line-pe-lure-08": {
@@ -206,7 +206,7 @@
       "status": "blocked",
       "price": 1255,
       "fetchedAt": "2026-12-02T17:51:46.289Z",
-      "attemptedAt": "2026-12-09T06:54:23.217Z",
+      "attemptedAt": "2026-12-10T10:38:19.844Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "leader-yamatoyo-2": {
@@ -215,7 +215,7 @@
       "status": "blocked",
       "price": 440,
       "fetchedAt": "2026-12-02T17:51:53.355Z",
-      "attemptedAt": "2026-12-09T06:54:28.359Z",
+      "attemptedAt": "2026-12-10T10:38:24.908Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "egi-k-35-005": {
@@ -224,7 +224,7 @@
       "status": "blocked",
       "price": 1123,
       "fetchedAt": "2026-12-02T17:52:00.498Z",
-      "attemptedAt": "2026-12-09T06:54:33.511Z",
+      "attemptedAt": "2026-12-10T10:38:29.969Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "egi-naory-18": {
@@ -233,44 +233,44 @@
       "status": "blocked",
       "price": 1164,
       "fetchedAt": "2026-12-02T17:52:07.587Z",
-      "attemptedAt": "2026-12-09T06:54:38.649Z",
+      "attemptedAt": "2026-12-10T10:38:35.037Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "rod-surf-25-420": {
       "asin": "B00T4950YE",
       "currency": "JPY",
-      "status": "blocked",
+      "status": "ok",
       "price": 9490,
-      "fetchedAt": "2026-12-02T17:52:14.413Z",
-      "attemptedAt": "2026-12-09T06:54:43.786Z",
-      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
+      "fetchedAt": "2026-12-10T10:30:30.677Z",
+      "attemptedAt": "2026-12-10T10:30:30.677Z",
+      "error": null
     },
     "rod-surf-20-360": {
       "asin": "B00T494M2A",
       "currency": "JPY",
-      "status": "blocked",
+      "status": "ok",
       "price": 7518,
-      "fetchedAt": "2026-12-02T17:52:21.347Z",
-      "attemptedAt": "2026-12-09T06:54:48.930Z",
-      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
+      "fetchedAt": "2026-12-10T10:30:37.525Z",
+      "attemptedAt": "2026-12-10T10:30:37.525Z",
+      "error": null
     },
     "rod-isokaze-4-53": {
       "asin": "B00T4954UY",
       "currency": "JPY",
-      "status": "blocked",
-      "price": 14000,
-      "fetchedAt": "2026-12-06T03:23:58.059Z",
-      "attemptedAt": "2026-12-09T06:54:54.066Z",
-      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
+      "status": "ok",
+      "price": 13675,
+      "fetchedAt": "2026-12-10T10:30:44.428Z",
+      "attemptedAt": "2026-12-10T10:30:44.428Z",
+      "error": null
     },
     "line-pitbull4-04": {
       "asin": "B079M5QW7Q",
       "currency": "JPY",
-      "status": "blocked",
+      "status": "ok",
       "price": 826,
-      "fetchedAt": "2026-12-06T03:24:05.215Z",
-      "attemptedAt": "2026-12-09T06:54:59.206Z",
-      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
+      "fetchedAt": "2026-12-10T10:30:51.377Z",
+      "attemptedAt": "2026-12-10T10:30:51.377Z",
+      "error": null
     },
     "lure-jpm-3-glow": {
       "asin": "B00NXP6UM6",
@@ -278,107 +278,107 @@
       "status": "blocked",
       "price": null,
       "fetchedAt": null,
-      "attemptedAt": "2026-12-09T06:55:04.345Z",
+      "attemptedAt": "2026-12-10T10:38:40.108Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "float-kit-ha176-m": {
       "asin": "B01GG5DBQM",
       "currency": "JPY",
-      "status": "blocked",
+      "status": "ok",
       "price": 433,
-      "fetchedAt": "2026-12-06T03:24:27.314Z",
-      "attemptedAt": "2026-12-09T06:55:09.489Z",
-      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
+      "fetchedAt": "2026-12-10T10:31:05.113Z",
+      "attemptedAt": "2026-12-10T10:31:05.113Z",
+      "error": null
     },
     "float-kit-ha176-l": {
       "asin": "B01GG5G17S",
       "currency": "JPY",
-      "status": "blocked",
+      "status": "ok",
       "price": 440,
-      "fetchedAt": "2026-12-06T03:24:34.609Z",
-      "attemptedAt": "2026-12-09T06:55:14.630Z",
-      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
+      "fetchedAt": "2026-12-10T10:31:12.175Z",
+      "attemptedAt": "2026-12-10T10:31:12.175Z",
+      "error": null
     },
     "burakuri-ve803-3": {
       "asin": "B002NP8ESK",
       "currency": "JPY",
-      "status": "blocked",
+      "status": "ok",
       "price": 438,
-      "fetchedAt": "2026-12-06T03:24:41.827Z",
-      "attemptedAt": "2026-12-09T06:55:19.767Z",
-      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
+      "fetchedAt": "2026-12-10T10:31:19.188Z",
+      "attemptedAt": "2026-12-10T10:31:19.188Z",
+      "error": null
     },
     "sliding-sinker-daiichi-8": {
       "asin": "B001HNKYFA",
       "currency": "JPY",
-      "status": "blocked",
+      "status": "ok",
       "price": 536,
-      "fetchedAt": "2026-12-06T03:24:48.904Z",
-      "attemptedAt": "2026-12-09T06:55:24.910Z",
-      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
+      "fetchedAt": "2026-12-10T10:31:25.998Z",
+      "attemptedAt": "2026-12-10T10:31:25.998Z",
+      "error": null
     },
     "sliding-sinker-daiichi-6": {
       "asin": "B000AR6VF6",
       "currency": "JPY",
-      "status": "blocked",
-      "price": 396,
-      "fetchedAt": "2026-12-06T03:24:56.104Z",
-      "attemptedAt": "2026-12-09T06:55:30.051Z",
-      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
+      "status": "ok",
+      "price": 455,
+      "fetchedAt": "2026-12-10T10:31:32.944Z",
+      "attemptedAt": "2026-12-10T10:31:32.944Z",
+      "error": null
     },
     "tenbin-jet-25": {
       "asin": "B000AQR33Q",
       "currency": "JPY",
-      "status": "blocked",
-      "price": 647,
-      "fetchedAt": "2026-12-06T03:25:03.352Z",
-      "attemptedAt": "2026-12-09T06:55:35.194Z",
-      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
+      "status": "ok",
+      "price": 679,
+      "fetchedAt": "2026-12-10T10:31:39.804Z",
+      "attemptedAt": "2026-12-10T10:31:39.804Z",
+      "error": null
     },
     "gandama-fujiwara-black": {
       "asin": "B01MFDG16V",
       "currency": "JPY",
-      "status": "blocked",
-      "price": 1154,
-      "fetchedAt": "2026-12-06T03:25:10.340Z",
-      "attemptedAt": "2026-12-09T06:55:40.335Z",
-      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
+      "status": "ok",
+      "price": 1155,
+      "fetchedAt": "2026-12-10T10:31:46.726Z",
+      "attemptedAt": "2026-12-10T10:31:46.726Z",
+      "error": null
     },
     "hook-chinu-aa302-3-15": {
       "asin": "B00J3EV6O8",
       "currency": "JPY",
-      "status": "blocked",
+      "status": "ok",
       "price": 242,
-      "fetchedAt": "2026-12-06T03:25:17.306Z",
-      "attemptedAt": "2026-12-09T06:55:45.480Z",
-      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
+      "fetchedAt": "2026-12-10T10:31:53.521Z",
+      "attemptedAt": "2026-12-10T10:31:53.521Z",
+      "error": null
     },
     "rig-dozuki-d309-5": {
       "asin": "B07NVN1RCD",
       "currency": "JPY",
-      "status": "blocked",
+      "status": "ok",
       "price": 308,
-      "fetchedAt": "2026-12-06T03:25:24.273Z",
-      "attemptedAt": "2026-12-09T06:55:50.617Z",
-      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
+      "fetchedAt": "2026-12-10T10:32:00.260Z",
+      "attemptedAt": "2026-12-10T10:32:00.260Z",
+      "error": null
     },
     "rig-kago-ha240-7": {
       "asin": "B00J3BEY4K",
       "currency": "JPY",
-      "status": "blocked",
+      "status": "ok",
       "price": 928,
-      "fetchedAt": "2026-12-06T03:25:31.370Z",
-      "attemptedAt": "2026-12-09T06:55:55.763Z",
-      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
+      "fetchedAt": "2026-12-10T10:32:07.100Z",
+      "attemptedAt": "2026-12-10T10:32:07.100Z",
+      "error": null
     },
     "rig-uki-sabiki-ha230-8": {
       "asin": "B00D3RLNHQ",
       "currency": "JPY",
-      "status": "blocked",
+      "status": "ok",
       "price": 641,
-      "fetchedAt": "2026-12-06T03:25:38.477Z",
-      "attemptedAt": "2026-12-09T06:56:00.901Z",
-      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
+      "fetchedAt": "2026-12-10T10:32:13.956Z",
+      "attemptedAt": "2026-12-10T10:32:13.956Z",
+      "error": null
     },
     "rig-sayori-ha143-35": {
       "asin": "B01HT91DIC",
@@ -386,17 +386,17 @@
       "status": "blocked",
       "price": 750,
       "fetchedAt": "2026-12-06T03:25:45.432Z",
-      "attemptedAt": "2026-12-09T06:56:06.043Z",
+      "attemptedAt": "2026-12-10T10:38:45.180Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "bait-power-isome-blue-thick": {
       "asin": "B004XV0MD2",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 572,
       "fetchedAt": "2026-12-06T03:25:52.411Z",
-      "attemptedAt": "2026-12-09T06:56:28.473Z",
-      "error": "Could not confirm the representative Tokyo delivery area"
+      "attemptedAt": "2026-12-10T10:38:50.241Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "bait-oki-hard-m": {
       "asin": "B00LGDBWNO",
@@ -404,7 +404,7 @@
       "status": "blocked",
       "price": 1395,
       "fetchedAt": "2026-12-06T03:25:59.227Z",
-      "attemptedAt": "2026-12-09T06:56:33.635Z",
+      "attemptedAt": "2026-12-10T10:38:55.305Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "rod-hechi-bjx270": {
@@ -413,7 +413,7 @@
       "status": "blocked",
       "price": 15032,
       "fetchedAt": "2026-12-02T17:54:34.623Z",
-      "attemptedAt": "2026-12-09T06:56:38.777Z",
+      "attemptedAt": "2026-12-10T10:39:00.372Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "leader-yamatoyo-15": {
@@ -422,7 +422,7 @@
       "status": "blocked",
       "price": 390,
       "fetchedAt": "2026-12-06T03:26:11.419Z",
-      "attemptedAt": "2026-12-09T06:56:43.916Z",
+      "attemptedAt": "2026-12-10T10:39:05.435Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "leader-yamatoyo-4": {
@@ -431,7 +431,7 @@
       "status": "blocked",
       "price": 439,
       "fetchedAt": "2026-12-02T17:54:48.432Z",
-      "attemptedAt": "2026-12-09T06:56:49.058Z",
+      "attemptedAt": "2026-12-10T10:39:10.503Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "leader-yamatoyo-5": {
@@ -440,7 +440,7 @@
       "status": "blocked",
       "price": 440,
       "fetchedAt": "2026-12-02T17:54:55.660Z",
-      "attemptedAt": "2026-12-09T06:56:54.201Z",
+      "attemptedAt": "2026-12-10T10:39:15.572Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "lure-jps-20": {
@@ -449,7 +449,7 @@
       "status": "blocked",
       "price": 825,
       "fetchedAt": "2026-11-20T03:16:21.580Z",
-      "attemptedAt": "2026-12-09T06:56:59.345Z",
+      "attemptedAt": "2026-12-10T10:39:20.639Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "lure-rapala-cd9": {
@@ -458,7 +458,7 @@
       "status": "blocked",
       "price": 1454,
       "fetchedAt": "2026-12-02T17:55:17.516Z",
-      "attemptedAt": "2026-12-09T06:57:04.488Z",
+      "attemptedAt": "2026-12-10T10:39:25.705Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "lure-chinu-rise50": {
@@ -467,7 +467,7 @@
       "status": "blocked",
       "price": 1155,
       "fetchedAt": "2026-12-02T17:55:24.755Z",
-      "attemptedAt": "2026-12-09T06:57:09.634Z",
+      "attemptedAt": "2026-12-10T10:39:30.770Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "snap-owner-00": {
@@ -476,7 +476,7 @@
       "status": "blocked",
       "price": null,
       "fetchedAt": null,
-      "attemptedAt": "2026-12-09T06:57:14.783Z",
+      "attemptedAt": "2026-12-10T10:39:35.839Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "net-lsfc500": {
@@ -485,7 +485,7 @@
       "status": "blocked",
       "price": 7979,
       "fetchedAt": "2026-12-02T17:55:46.542Z",
-      "attemptedAt": "2026-12-09T06:57:19.927Z",
+      "attemptedAt": "2026-12-10T10:39:40.904Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "cooler-minicool2-s650": {
@@ -494,7 +494,7 @@
       "status": "blocked",
       "price": 4400,
       "fetchedAt": "2026-12-02T17:55:53.408Z",
-      "attemptedAt": "2026-12-09T06:57:25.079Z",
+      "attemptedAt": "2026-12-10T10:39:45.970Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "reel-crest-lt2000": {
@@ -503,7 +503,7 @@
       "status": "blocked",
       "price": null,
       "fetchedAt": null,
-      "attemptedAt": "2026-12-09T06:57:30.219Z",
+      "attemptedAt": "2026-12-10T10:39:51.032Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "reel-crest-lt4000": {
@@ -512,17 +512,17 @@
       "status": "blocked",
       "price": null,
       "fetchedAt": null,
-      "attemptedAt": "2026-12-09T06:57:35.363Z",
+      "attemptedAt": "2026-12-10T10:39:56.100Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "pliers-staincore190": {
       "asin": "B08ZSM87SF",
       "currency": "JPY",
-      "status": "blocked",
-      "price": 3832,
-      "fetchedAt": "2026-12-02T17:56:30.096Z",
-      "attemptedAt": "2026-12-09T06:57:40.508Z",
-      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
+      "status": "ok",
+      "price": 3999,
+      "fetchedAt": "2026-12-10T10:40:02.196Z",
+      "attemptedAt": "2026-12-10T10:40:02.196Z",
+      "error": null
     },
     "chum-amihime": {
       "asin": "B0711KFYX7",
@@ -530,7 +530,7 @@
       "status": "blocked",
       "price": 917,
       "fetchedAt": "2026-12-02T17:56:37.100Z",
-      "attemptedAt": "2026-12-09T06:57:45.653Z",
+      "attemptedAt": "2026-12-10T10:40:07.304Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "rig-choi-k017-6": {
@@ -539,7 +539,7 @@
       "status": "blocked",
       "price": 440,
       "fetchedAt": "2026-12-02T17:56:43.968Z",
-      "attemptedAt": "2026-12-09T06:57:50.799Z",
+      "attemptedAt": "2026-12-10T10:40:12.368Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "lure-riseblade-10": {
@@ -548,7 +548,7 @@
       "status": "blocked",
       "price": 1138,
       "fetchedAt": "2026-12-02T17:56:50.884Z",
-      "attemptedAt": "2026-12-09T06:57:55.943Z",
+      "attemptedAt": "2026-12-10T10:40:17.429Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "rig-choi-k017-10": {
@@ -557,17 +557,17 @@
       "status": "blocked",
       "price": 440,
       "fetchedAt": "2026-12-02T17:56:57.786Z",
-      "attemptedAt": "2026-12-09T06:58:01.084Z",
+      "attemptedAt": "2026-12-10T10:40:22.493Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "rig-kago-ha240-9": {
       "asin": "B00J3BEZ0S",
       "currency": "JPY",
-      "status": "blocked",
-      "price": 960,
-      "fetchedAt": "2026-12-02T17:57:04.777Z",
-      "attemptedAt": "2026-12-09T06:58:06.227Z",
-      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
+      "status": "ok",
+      "price": 1006,
+      "fetchedAt": "2026-12-10T10:34:01.296Z",
+      "attemptedAt": "2026-12-10T10:34:01.296Z",
+      "error": null
     },
     "shock-surf-caster-3-12": {
       "asin": "B001HYAZF8",
@@ -575,7 +575,7 @@
       "status": "blocked",
       "price": 852,
       "fetchedAt": "2026-12-02T17:57:11.504Z",
-      "attemptedAt": "2026-12-09T06:58:11.371Z",
+      "attemptedAt": "2026-12-10T10:40:27.560Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "rig-kisu-k001-7": {
@@ -584,7 +584,7 @@
       "status": "blocked",
       "price": 157,
       "fetchedAt": "2026-12-02T17:57:18.372Z",
-      "attemptedAt": "2026-12-09T06:58:16.511Z",
+      "attemptedAt": "2026-12-10T10:40:32.619Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "rig-karei-nt364-12": {
@@ -593,7 +593,7 @@
       "status": "blocked",
       "price": 861,
       "fetchedAt": "2026-12-02T17:57:25.386Z",
-      "attemptedAt": "2026-12-09T06:58:21.700Z",
+      "attemptedAt": "2026-12-10T10:40:37.685Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "sinker-nasu-daiichi-5": {
@@ -602,7 +602,7 @@
       "status": "blocked",
       "price": 198,
       "fetchedAt": "2026-12-02T17:57:32.270Z",
-      "attemptedAt": "2026-12-09T06:58:26.839Z",
+      "attemptedAt": "2026-12-10T10:40:42.749Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "sinker-nasu-daiichi-6": {
@@ -611,7 +611,7 @@
       "status": "blocked",
       "price": 453,
       "fetchedAt": "2026-12-02T17:57:39.048Z",
-      "attemptedAt": "2026-12-09T06:58:31.994Z",
+      "attemptedAt": "2026-12-10T10:40:47.815Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "swivel-nt-8": {
@@ -620,17 +620,17 @@
       "status": "blocked",
       "price": 193,
       "fetchedAt": "2026-12-02T17:57:45.799Z",
-      "attemptedAt": "2026-12-09T06:58:37.132Z",
+      "attemptedAt": "2026-12-10T10:40:52.886Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "bait-power-crab-black-m": {
       "asin": "B07FQ1SSGT",
       "currency": "JPY",
-      "status": "blocked",
-      "price": 880,
-      "fetchedAt": "2026-12-02T17:57:52.812Z",
-      "attemptedAt": "2026-12-09T06:58:42.274Z",
-      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
+      "status": "ok",
+      "price": 849,
+      "fetchedAt": "2026-12-10T10:40:59.072Z",
+      "attemptedAt": "2026-12-10T10:40:59.072Z",
+      "error": null
     },
     "bait-kibinago": {
       "asin": "B0F4D2TSNT",
@@ -638,7 +638,7 @@
       "status": "blocked",
       "price": 715,
       "fetchedAt": "2026-12-02T17:57:59.430Z",
-      "attemptedAt": "2026-12-09T06:58:47.428Z",
+      "attemptedAt": "2026-12-10T10:41:04.164Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "hook-owner-maruseigo-13-3": {
@@ -647,7 +647,7 @@
       "status": "blocked",
       "price": 169,
       "fetchedAt": "2026-12-02T17:58:06.461Z",
-      "attemptedAt": "2026-12-09T06:58:52.572Z",
+      "attemptedAt": "2026-12-10T10:41:09.241Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "float-tachiuo-l3lg": {
@@ -656,17 +656,17 @@
       "status": "blocked",
       "price": 2105,
       "fetchedAt": "2026-12-06T03:28:44.718Z",
-      "attemptedAt": "2026-12-09T06:58:57.716Z",
+      "attemptedAt": "2026-12-10T10:41:14.309Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "rig-hokke-nb602-12": {
       "asin": "B00GAUW39K",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 554,
       "fetchedAt": "2026-12-02T17:58:20.064Z",
-      "attemptedAt": "2026-12-09T06:59:20.141Z",
-      "error": "Could not confirm the representative Tokyo delivery area"
+      "attemptedAt": "2026-12-10T10:41:19.370Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "rig-hokkaido-hs556-6": {
       "asin": "B01M9FCUD7",
@@ -674,7 +674,7 @@
       "status": "blocked",
       "price": 521,
       "fetchedAt": "2026-12-02T17:58:26.979Z",
-      "attemptedAt": "2026-12-09T06:59:25.305Z",
+      "attemptedAt": "2026-12-10T10:41:24.438Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "sinker-nasu25": {
@@ -683,7 +683,7 @@
       "status": "blocked",
       "price": 467,
       "fetchedAt": "2026-12-02T17:58:33.815Z",
-      "attemptedAt": "2026-12-09T06:59:30.461Z",
+      "attemptedAt": "2026-12-10T10:41:29.502Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "cushion-toho-2200": {
@@ -692,7 +692,7 @@
       "status": "blocked",
       "price": 313,
       "fetchedAt": "2026-12-02T17:58:40.686Z",
-      "attemptedAt": "2026-12-09T06:59:35.603Z",
+      "attemptedAt": "2026-12-10T10:41:34.567Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "rig-kamasu-ha202-10": {
@@ -701,26 +701,26 @@
       "status": "blocked",
       "price": 660,
       "fetchedAt": "2026-12-02T17:58:47.340Z",
-      "attemptedAt": "2026-12-09T06:59:40.750Z",
+      "attemptedAt": "2026-12-10T10:41:39.633Z",
       "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "rig-uki-sabiki-ha230-6": {
       "asin": "B00D3RLN62",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 768,
       "fetchedAt": "2026-12-02T17:58:54.152Z",
-      "attemptedAt": "2026-12-09T07:00:02.976Z",
-      "error": "Could not confirm the representative Tokyo delivery area"
+      "attemptedAt": "2026-12-10T10:41:44.693Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "cooler-lighttrunk-s3200": {
       "asin": "B083WGRWJP",
       "currency": "JPY",
-      "status": "blocked",
+      "status": "ok",
       "price": 12854,
-      "fetchedAt": "2026-12-02T17:59:01.125Z",
-      "attemptedAt": "2026-12-09T07:00:08.141Z",
-      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
+      "fetchedAt": "2026-12-10T10:35:28.363Z",
+      "attemptedAt": "2026-12-10T10:35:28.363Z",
+      "error": null
     }
   },
   "deliveryPostalCode": "100-0001"
