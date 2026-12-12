@@ -1,141 +1,141 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T11:53:49.815Z",
+  "updatedAt": "2026-12-12T12:16:38.081Z",
   "products": {
     "rod-3-300": {
       "asin": "B06Y5DCTZD",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 11176,
       "fetchedAt": "2026-12-11T11:46:09.734Z",
-      "attemptedAt": "2026-12-11T11:46:09.734Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:06:48.686Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "rod-2-300": {
       "asin": "B06Y57LTNK",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 9643,
       "fetchedAt": "2026-12-11T11:46:16.460Z",
-      "attemptedAt": "2026-12-11T11:46:16.460Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:06:55.305Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "reel-cf2500": {
       "asin": "B01N7UIMFF",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 4444,
       "fetchedAt": "2026-12-11T11:46:23.222Z",
-      "attemptedAt": "2026-12-11T11:46:23.222Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:07:02.056Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "reel-2500": {
       "asin": "B01MTAC6LF",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 4089,
       "fetchedAt": "2026-12-11T11:46:30.018Z",
-      "attemptedAt": "2026-12-11T11:46:30.018Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:07:08.764Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "line-3": {
       "asin": "B0BTH65BMH",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 1042,
       "fetchedAt": "2026-12-11T11:46:36.749Z",
-      "attemptedAt": "2026-12-11T11:46:36.749Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:07:15.627Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "line-2": {
       "asin": "B0BTH41SBX",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 1038,
       "fetchedAt": "2026-12-11T11:46:43.422Z",
-      "attemptedAt": "2026-12-11T11:46:43.422Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:07:22.396Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "rig-6": {
       "asin": "B00BTNM0E6",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 411,
       "fetchedAt": "2026-12-11T11:46:50.397Z",
-      "attemptedAt": "2026-12-11T11:46:50.397Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:07:29.252Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "rig-8": {
       "asin": "B00BTNM1KY",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 506,
       "fetchedAt": "2026-12-11T11:46:57.356Z",
-      "attemptedAt": "2026-12-11T11:46:57.356Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:07:36.095Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "bait-amihime": {
       "asin": "B0711KFYX7",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 917,
       "fetchedAt": "2026-12-11T11:47:04.058Z",
-      "attemptedAt": "2026-12-11T11:47:04.058Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:07:42.744Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "bucket-daiwa": {
       "asin": "B0CH3D5B2R",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 2467,
       "fetchedAt": "2026-12-11T11:47:10.910Z",
-      "attemptedAt": "2026-12-11T11:47:10.910Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:07:49.622Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "safety-tokarau": {
       "asin": "B08T5LXFCG",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 6400,
       "fetchedAt": "2026-12-11T11:47:17.853Z",
-      "attemptedAt": "2026-12-11T11:47:17.853Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:07:56.299Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "basket-riseway-6": {
       "asin": "B07HFTBWBN",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 464,
       "fetchedAt": "2026-12-11T11:47:24.640Z",
-      "attemptedAt": "2026-12-11T11:47:24.640Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:08:03.114Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "basket-riseway-10": {
       "asin": "B07HFSRS9P",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 839,
       "fetchedAt": "2026-12-11T11:47:31.292Z",
-      "attemptedAt": "2026-12-11T11:47:31.292Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:08:09.821Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "bucket-risu-8": {
       "asin": "B002P9A77U",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 891,
       "fetchedAt": "2026-12-11T11:47:38.089Z",
-      "attemptedAt": "2026-12-11T11:47:38.089Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:08:16.435Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "egi-k-30-005": {
       "asin": "B07CWXSDRX",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 1325,
       "fetchedAt": "2026-12-11T11:47:45.224Z",
-      "attemptedAt": "2026-12-11T11:47:45.224Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:08:23.605Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "rod-lurenist-68ls": {
       "asin": "B07CZ62TMR",
@@ -143,7 +143,7 @@
       "status": "error",
       "price": null,
       "fetchedAt": null,
-      "attemptedAt": "2026-12-11T11:47:59.866Z",
+      "attemptedAt": "2026-12-12T12:08:38.237Z",
       "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "rod-lurenist-86ml": {
@@ -152,7 +152,7 @@
       "status": "error",
       "price": null,
       "fetchedAt": null,
-      "attemptedAt": "2026-12-11T11:48:14.405Z",
+      "attemptedAt": "2026-12-12T12:08:52.722Z",
       "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "rod-lurenist-86m": {
@@ -161,17 +161,17 @@
       "status": "error",
       "price": null,
       "fetchedAt": null,
-      "attemptedAt": "2026-12-11T11:48:29.306Z",
+      "attemptedAt": "2026-12-12T12:09:07.182Z",
       "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "rod-anazuri-m110": {
       "asin": "B083SF82FD",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 5858,
       "fetchedAt": "2026-12-11T11:48:35.996Z",
-      "attemptedAt": "2026-12-11T11:48:35.996Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:09:13.813Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "reel-crest-lt2500": {
       "asin": "B089NGG3LC",
@@ -179,98 +179,98 @@
       "status": "error",
       "price": null,
       "fetchedAt": null,
-      "attemptedAt": "2026-12-11T11:48:50.620Z",
+      "attemptedAt": "2026-12-12T12:09:28.287Z",
       "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "reel-chinumaster90": {
       "asin": "B07MZX8H73",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 9343,
       "fetchedAt": "2026-12-11T11:48:57.341Z",
-      "attemptedAt": "2026-12-11T11:48:57.341Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:09:34.963Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "line-pe-x8-08": {
       "asin": "B06X6FR6L8",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 1449,
       "fetchedAt": "2026-12-11T11:49:04.349Z",
-      "attemptedAt": "2026-12-11T11:49:04.349Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:09:41.928Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "line-pe-lure-08": {
       "asin": "B07NHCBCJ4",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 1255,
       "fetchedAt": "2026-12-11T11:49:11.161Z",
-      "attemptedAt": "2026-12-11T11:49:11.161Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:09:48.643Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "leader-yamatoyo-2": {
       "asin": "B002NPHMFQ",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 390,
       "fetchedAt": "2026-12-11T11:49:17.908Z",
-      "attemptedAt": "2026-12-11T11:49:17.908Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:09:55.410Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "egi-k-35-005": {
       "asin": "B078ZWQHQ8",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 1367,
       "fetchedAt": "2026-12-11T11:49:25.047Z",
-      "attemptedAt": "2026-12-11T11:49:25.047Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:10:02.449Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "egi-naory-18": {
       "asin": "B0DTWZPR2S",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 1088,
       "fetchedAt": "2026-12-11T11:49:32.049Z",
-      "attemptedAt": "2026-12-11T11:49:32.049Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:10:09.417Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "rod-surf-25-420": {
       "asin": "B00T4950YE",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 9490,
       "fetchedAt": "2026-12-11T11:49:38.936Z",
-      "attemptedAt": "2026-12-11T11:49:38.936Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:10:16.112Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "rod-surf-20-360": {
       "asin": "B00T494M2A",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 7518,
       "fetchedAt": "2026-12-11T11:49:45.806Z",
-      "attemptedAt": "2026-12-11T11:49:45.806Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:10:22.866Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "rod-isokaze-4-53": {
       "asin": "B00T4954UY",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 13675,
       "fetchedAt": "2026-12-11T11:49:52.642Z",
-      "attemptedAt": "2026-12-11T11:49:52.642Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:10:29.743Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "line-pitbull4-04": {
       "asin": "B079M5QW7Q",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 826,
       "fetchedAt": "2026-12-11T11:49:59.719Z",
-      "attemptedAt": "2026-12-11T11:49:59.719Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:10:36.676Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "lure-jpm-3-glow": {
       "asin": "B00NXP6UM6",
@@ -278,170 +278,170 @@
       "status": "error",
       "price": null,
       "fetchedAt": null,
-      "attemptedAt": "2026-12-11T11:50:06.478Z",
+      "attemptedAt": "2026-12-12T12:10:43.316Z",
       "error": "Product identity/selected ASIN did not match the catalog"
     },
     "float-kit-ha176-m": {
       "asin": "B01GG5DBQM",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 433,
       "fetchedAt": "2026-12-11T11:50:13.476Z",
-      "attemptedAt": "2026-12-11T11:50:13.476Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:10:50.239Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "float-kit-ha176-l": {
       "asin": "B01GG5G17S",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 440,
       "fetchedAt": "2026-12-11T11:50:20.520Z",
-      "attemptedAt": "2026-12-11T11:50:20.520Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:10:57.281Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "burakuri-ve803-3": {
       "asin": "B002NP8ESK",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 457,
       "fetchedAt": "2026-12-11T11:50:27.442Z",
-      "attemptedAt": "2026-12-11T11:50:27.442Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:11:04.202Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "sliding-sinker-daiichi-8": {
       "asin": "B001HNKYFA",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 536,
       "fetchedAt": "2026-12-11T11:50:34.261Z",
-      "attemptedAt": "2026-12-11T11:50:34.261Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:11:10.973Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "sliding-sinker-daiichi-6": {
       "asin": "B000AR6VF6",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 455,
       "fetchedAt": "2026-12-11T11:50:41.149Z",
-      "attemptedAt": "2026-12-11T11:50:41.149Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:11:17.820Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "tenbin-jet-25": {
       "asin": "B000AQR33Q",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 677,
       "fetchedAt": "2026-12-11T11:50:47.970Z",
-      "attemptedAt": "2026-12-11T11:50:47.970Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:11:24.596Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "gandama-fujiwara-black": {
       "asin": "B01MFDG16V",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 1142,
       "fetchedAt": "2026-12-11T11:50:54.881Z",
-      "attemptedAt": "2026-12-11T11:50:54.881Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:11:31.297Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "hook-chinu-aa302-3-15": {
       "asin": "B00J3EV6O8",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 242,
       "fetchedAt": "2026-12-11T11:51:01.679Z",
-      "attemptedAt": "2026-12-11T11:51:01.679Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:11:37.970Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "rig-dozuki-d309-5": {
       "asin": "B07NVN1RCD",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 308,
       "fetchedAt": "2026-12-11T11:51:08.548Z",
-      "attemptedAt": "2026-12-11T11:51:08.548Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:11:44.656Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "rig-kago-ha240-7": {
       "asin": "B00J3BEY4K",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 928,
       "fetchedAt": "2026-12-11T11:51:15.271Z",
-      "attemptedAt": "2026-12-11T11:51:15.271Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:11:51.315Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "rig-uki-sabiki-ha230-8": {
       "asin": "B00D3RLNHQ",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 641,
       "fetchedAt": "2026-12-11T11:51:22.029Z",
-      "attemptedAt": "2026-12-11T11:51:22.029Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:11:58.032Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "rig-sayori-ha143-35": {
       "asin": "B01HT91DIC",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 750,
       "fetchedAt": "2026-12-11T11:51:28.857Z",
-      "attemptedAt": "2026-12-11T11:51:28.857Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:12:04.771Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "bait-power-isome-blue-thick": {
       "asin": "B004XV0MD2",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 572,
       "fetchedAt": "2026-12-11T11:51:35.788Z",
-      "attemptedAt": "2026-12-11T11:51:35.788Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:12:11.393Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "bait-oki-hard-m": {
       "asin": "B00LGDBWNO",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 1395,
       "fetchedAt": "2026-12-11T11:51:42.453Z",
-      "attemptedAt": "2026-12-11T11:51:42.453Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:12:18.064Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "rod-hechi-bjx270": {
       "asin": "B083QHVD81",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 15169,
       "fetchedAt": "2026-12-11T11:51:49.202Z",
-      "attemptedAt": "2026-12-11T11:51:49.202Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:12:24.678Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "leader-yamatoyo-15": {
       "asin": "B002NPJP5Q",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 390,
       "fetchedAt": "2026-12-11T11:51:56.017Z",
-      "attemptedAt": "2026-12-11T11:51:56.017Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:12:31.315Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "leader-yamatoyo-4": {
       "asin": "B002NPFKG4",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 439,
       "fetchedAt": "2026-12-11T11:52:02.821Z",
-      "attemptedAt": "2026-12-11T11:52:02.821Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:12:37.980Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "leader-yamatoyo-5": {
       "asin": "B002NPHMKQ",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 649,
       "fetchedAt": "2026-12-11T11:52:09.906Z",
-      "attemptedAt": "2026-12-11T11:52:09.906Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:12:44.950Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "lure-jps-20": {
       "asin": "B00JRT99KW",
@@ -449,26 +449,26 @@
       "status": "unavailable",
       "price": null,
       "fetchedAt": null,
-      "attemptedAt": "2026-12-11T11:52:16.691Z",
+      "attemptedAt": "2026-12-12T12:01:51.487Z",
       "error": null
     },
     "lure-rapala-cd9": {
       "asin": "B001NXC95M",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 1515,
       "fetchedAt": "2026-12-11T11:52:23.560Z",
-      "attemptedAt": "2026-12-11T11:52:23.560Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:12:51.789Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "lure-chinu-rise50": {
       "asin": "B08VMTLDPC",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 1155,
       "fetchedAt": "2026-12-11T11:52:30.406Z",
-      "attemptedAt": "2026-12-11T11:52:30.406Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:12:58.534Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "snap-owner-00": {
       "asin": "B000BSAWS6",
@@ -476,26 +476,26 @@
       "status": "error",
       "price": null,
       "fetchedAt": null,
-      "attemptedAt": "2026-12-11T11:52:45.042Z",
+      "attemptedAt": "2026-12-12T12:13:13.133Z",
       "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "net-lsfc500": {
       "asin": "B0BDRL3VFK",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 8145,
       "fetchedAt": "2026-12-11T11:52:52.073Z",
-      "attemptedAt": "2026-12-11T11:52:52.073Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:13:19.925Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "cooler-minicool2-s650": {
       "asin": "B0GFL71WXV",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 4951,
       "fetchedAt": "2026-12-11T11:52:58.821Z",
-      "attemptedAt": "2026-12-11T11:52:58.821Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:13:26.589Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "reel-crest-lt2000": {
       "asin": "B089NLF95Y",
@@ -503,7 +503,7 @@
       "status": "error",
       "price": null,
       "fetchedAt": null,
-      "attemptedAt": "2026-12-11T11:53:13.479Z",
+      "attemptedAt": "2026-12-12T12:13:41.072Z",
       "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "reel-crest-lt4000": {
@@ -512,98 +512,98 @@
       "status": "error",
       "price": null,
       "fetchedAt": null,
-      "attemptedAt": "2026-12-11T11:53:28.320Z",
+      "attemptedAt": "2026-12-12T12:13:55.842Z",
       "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "pliers-staincore190": {
       "asin": "B08ZSM87SF",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 3999,
       "fetchedAt": "2026-12-11T11:53:35.233Z",
-      "attemptedAt": "2026-12-11T11:53:35.233Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:14:02.578Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "chum-amihime": {
       "asin": "B0711KFYX7",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 917,
       "fetchedAt": "2026-12-11T11:42:36.625Z",
-      "attemptedAt": "2026-12-11T11:42:36.625Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:14:09.405Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "rig-choi-k017-6": {
       "asin": "B003UDR7AU",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 440,
       "fetchedAt": "2026-12-11T11:42:43.614Z",
-      "attemptedAt": "2026-12-11T11:42:43.614Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:14:16.257Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "lure-riseblade-10": {
       "asin": "B0FHH5VNDR",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 950,
       "fetchedAt": "2026-12-11T11:42:50.384Z",
-      "attemptedAt": "2026-12-11T11:42:50.384Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:14:22.922Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "rig-choi-k017-10": {
       "asin": "B003B8G0D4",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 440,
       "fetchedAt": "2026-12-11T11:42:57.263Z",
-      "attemptedAt": "2026-12-11T11:42:57.263Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:14:29.699Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "rig-kago-ha240-9": {
       "asin": "B00J3BEZ0S",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 1006,
       "fetchedAt": "2026-12-11T11:43:04.057Z",
-      "attemptedAt": "2026-12-11T11:43:04.057Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:14:36.320Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "shock-surf-caster-3-12": {
       "asin": "B001HYAZF8",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 946,
       "fetchedAt": "2026-12-11T11:43:10.843Z",
-      "attemptedAt": "2026-12-11T11:43:10.843Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:14:42.986Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "rig-kisu-k001-7": {
       "asin": "B00I1AS2S8",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 157,
       "fetchedAt": "2026-12-11T11:43:17.651Z",
-      "attemptedAt": "2026-12-11T11:43:17.651Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:14:49.628Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "rig-karei-nt364-12": {
       "asin": "B002NPF8NO",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 861,
       "fetchedAt": "2026-12-11T11:43:24.433Z",
-      "attemptedAt": "2026-12-11T11:43:24.433Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:14:56.379Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "sinker-nasu-daiichi-5": {
       "asin": "B000AR6WIW",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 558,
       "fetchedAt": "2026-12-11T11:43:31.248Z",
-      "attemptedAt": "2026-12-11T11:43:31.248Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:15:03.127Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "sinker-nasu-daiichi-6": {
       "asin": "B000AR6WJ6",
@@ -611,116 +611,116 @@
       "status": "error",
       "price": 453,
       "fetchedAt": "2026-12-02T17:57:39.048Z",
-      "attemptedAt": "2026-12-11T11:53:49.815Z",
+      "attemptedAt": "2026-12-12T12:15:17.592Z",
       "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "swivel-nt-8": {
       "asin": "B007JJS21O",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 193,
       "fetchedAt": "2026-12-11T11:43:52.466Z",
-      "attemptedAt": "2026-12-11T11:43:52.466Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:15:24.173Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "bait-power-crab-black-m": {
       "asin": "B07FQ1SSGT",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 880,
       "fetchedAt": "2026-12-11T11:43:59.474Z",
-      "attemptedAt": "2026-12-11T11:43:59.474Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:15:31.323Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "bait-kibinago": {
       "asin": "B0F4D2TSNT",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 715,
       "fetchedAt": "2026-12-11T11:44:06.089Z",
-      "attemptedAt": "2026-12-11T11:44:06.089Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:15:37.809Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "hook-owner-maruseigo-13-3": {
       "asin": "B000AR25KG",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 169,
       "fetchedAt": "2026-12-11T11:44:12.896Z",
-      "attemptedAt": "2026-12-11T11:44:12.896Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:15:44.525Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "float-tachiuo-l3lg": {
       "asin": "B00V5M80ZY",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 2377,
       "fetchedAt": "2026-12-11T11:44:19.921Z",
-      "attemptedAt": "2026-12-11T11:44:19.921Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:15:51.301Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "rig-hokke-nb602-12": {
       "asin": "B00GAUW39K",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 534,
       "fetchedAt": "2026-12-11T11:44:26.651Z",
-      "attemptedAt": "2026-12-11T11:44:26.651Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:15:57.876Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "rig-hokkaido-hs556-6": {
       "asin": "B01M9FCUD7",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 501,
       "fetchedAt": "2026-12-11T11:44:33.434Z",
-      "attemptedAt": "2026-12-11T11:44:33.434Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:16:04.563Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "sinker-nasu25": {
       "asin": "B000AR6WMS",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 498,
       "fetchedAt": "2026-12-11T11:44:40.215Z",
-      "attemptedAt": "2026-12-11T11:44:40.215Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:16:11.308Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "cushion-toho-2200": {
       "asin": "B008ULQ9VA",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 313,
       "fetchedAt": "2026-12-11T11:44:47.014Z",
-      "attemptedAt": "2026-12-11T11:44:47.014Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:16:18.007Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "rig-kamasu-ha202-10": {
       "asin": "B0DTYDZ5KK",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 404,
       "fetchedAt": "2026-12-11T11:44:53.679Z",
-      "attemptedAt": "2026-12-11T11:44:53.679Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:16:24.591Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "rig-uki-sabiki-ha230-6": {
       "asin": "B00D3RLN62",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 881,
       "fetchedAt": "2026-12-11T11:45:00.610Z",
-      "attemptedAt": "2026-12-11T11:45:00.610Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:16:31.316Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     },
     "cooler-lighttrunk-s3200": {
       "asin": "B083WGRWJP",
       "currency": "JPY",
-      "status": "ok",
+      "status": "error",
       "price": 12854,
       "fetchedAt": "2026-12-11T11:45:07.635Z",
-      "attemptedAt": "2026-12-11T11:45:07.635Z",
-      "error": null
+      "attemptedAt": "2026-12-12T12:16:38.081Z",
+      "error": "No unambiguous JPY purchase price found in the main product price area"
     }
   },
   "deliveryPostalCode": "100-0001"
