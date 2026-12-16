@@ -1,60 +1,60 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T16:24:36.838Z",
+  "updatedAt": "2026-12-16T10:06:55.006Z",
   "products": {
     "rod-3-300": {
       "asin": "B06Y5DCTZD",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 11176,
       "fetchedAt": "2026-12-11T11:46:09.734Z",
-      "attemptedAt": "2026-12-15T16:14:59.895Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T09:59:08.144Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "rod-2-300": {
       "asin": "B06Y57LTNK",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 9643,
       "fetchedAt": "2026-12-11T11:46:16.460Z",
-      "attemptedAt": "2026-12-15T16:15:06.807Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T09:59:13.269Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "reel-cf2500": {
       "asin": "B01N7UIMFF",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 4444,
       "fetchedAt": "2026-12-11T11:46:23.222Z",
-      "attemptedAt": "2026-12-15T16:15:13.734Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T09:59:18.394Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "reel-2500": {
       "asin": "B01MTAC6LF",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 4089,
       "fetchedAt": "2026-12-11T11:46:30.018Z",
-      "attemptedAt": "2026-12-15T16:15:20.698Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T09:59:23.516Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "line-3": {
       "asin": "B0BTH65BMH",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 1042,
       "fetchedAt": "2026-12-11T11:46:36.749Z",
-      "attemptedAt": "2026-12-15T16:15:27.472Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T09:59:28.642Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "line-2": {
       "asin": "B0BTH41SBX",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 1038,
       "fetchedAt": "2026-12-11T11:46:43.422Z",
-      "attemptedAt": "2026-12-15T16:15:34.221Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T09:59:33.768Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "rig-6": {
       "asin": "B00BTNM0E6",
@@ -62,458 +62,458 @@
       "status": "error",
       "price": 411,
       "fetchedAt": "2026-12-11T11:46:50.397Z",
-      "attemptedAt": "2026-12-15T16:15:41.340Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T09:59:56.258Z",
+      "error": "Could not confirm the representative Tokyo delivery area"
     },
     "rig-8": {
       "asin": "B00BTNM1KY",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 506,
       "fetchedAt": "2026-12-11T11:46:57.356Z",
-      "attemptedAt": "2026-12-15T16:15:48.288Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:00:01.404Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "bait-amihime": {
       "asin": "B0711KFYX7",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 917,
       "fetchedAt": "2026-12-11T11:47:04.058Z",
-      "attemptedAt": "2026-12-15T16:15:55.013Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:00:06.532Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "bucket-daiwa": {
       "asin": "B0CH3D5B2R",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 2467,
       "fetchedAt": "2026-12-11T11:47:10.910Z",
-      "attemptedAt": "2026-12-15T16:16:01.854Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:00:11.653Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "safety-tokarau": {
       "asin": "B08T5LXFCG",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 6400,
       "fetchedAt": "2026-12-11T11:47:17.853Z",
-      "attemptedAt": "2026-12-15T16:16:08.784Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:00:16.768Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "basket-riseway-6": {
       "asin": "B07HFTBWBN",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 464,
       "fetchedAt": "2026-12-11T11:47:24.640Z",
-      "attemptedAt": "2026-12-15T16:16:15.601Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:00:21.883Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "basket-riseway-10": {
       "asin": "B07HFSRS9P",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 839,
       "fetchedAt": "2026-12-11T11:47:31.292Z",
-      "attemptedAt": "2026-12-15T16:16:22.345Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:00:27.003Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "bucket-risu-8": {
       "asin": "B002P9A77U",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 891,
       "fetchedAt": "2026-12-11T11:47:38.089Z",
-      "attemptedAt": "2026-12-15T16:16:29.146Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:00:32.123Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "egi-k-30-005": {
       "asin": "B07CWXSDRX",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 1325,
       "fetchedAt": "2026-12-11T11:47:45.224Z",
-      "attemptedAt": "2026-12-15T16:16:36.270Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:00:37.248Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "rod-lurenist-68ls": {
       "asin": "B07CZ62TMR",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": null,
       "fetchedAt": null,
-      "attemptedAt": "2026-12-15T16:16:43.094Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:00:42.377Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "rod-lurenist-86ml": {
       "asin": "B07CZ6Z5TN",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": null,
       "fetchedAt": null,
-      "attemptedAt": "2026-12-15T16:16:49.754Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:00:47.496Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "rod-lurenist-86m": {
       "asin": "B07CZ67WKZ",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": null,
       "fetchedAt": null,
-      "attemptedAt": "2026-12-15T16:16:56.489Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:00:52.618Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "rod-anazuri-m110": {
       "asin": "B083SF82FD",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 5858,
       "fetchedAt": "2026-12-11T11:48:35.996Z",
-      "attemptedAt": "2026-12-15T16:17:03.314Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:00:57.738Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "reel-crest-lt2500": {
       "asin": "B089NGG3LC",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": null,
       "fetchedAt": null,
-      "attemptedAt": "2026-12-15T16:17:17.970Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:01:02.860Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "reel-chinumaster90": {
       "asin": "B07MZX8H73",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 9343,
       "fetchedAt": "2026-12-11T11:48:57.341Z",
-      "attemptedAt": "2026-12-15T16:17:24.702Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:01:07.984Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "line-pe-x8-08": {
       "asin": "B06X6FR6L8",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 1449,
       "fetchedAt": "2026-12-11T11:49:04.349Z",
-      "attemptedAt": "2026-12-15T16:17:31.832Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:01:13.102Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "line-pe-lure-08": {
       "asin": "B07NHCBCJ4",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 1255,
       "fetchedAt": "2026-12-11T11:49:11.161Z",
-      "attemptedAt": "2026-12-15T16:17:38.709Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:01:18.230Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "leader-yamatoyo-2": {
       "asin": "B002NPHMFQ",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 390,
       "fetchedAt": "2026-12-11T11:49:17.908Z",
-      "attemptedAt": "2026-12-15T16:17:45.630Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:01:23.351Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "egi-k-35-005": {
       "asin": "B078ZWQHQ8",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 1367,
       "fetchedAt": "2026-12-11T11:49:25.047Z",
-      "attemptedAt": "2026-12-15T16:17:52.930Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:01:28.478Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "egi-naory-18": {
       "asin": "B0DTWZPR2S",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 1088,
       "fetchedAt": "2026-12-11T11:49:32.049Z",
-      "attemptedAt": "2026-12-15T16:17:59.978Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:01:33.599Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "rod-surf-25-420": {
       "asin": "B00T4950YE",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 9490,
       "fetchedAt": "2026-12-11T11:49:38.936Z",
-      "attemptedAt": "2026-12-15T16:18:06.830Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:01:38.728Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "rod-surf-20-360": {
       "asin": "B00T494M2A",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 7518,
       "fetchedAt": "2026-12-11T11:49:45.806Z",
-      "attemptedAt": "2026-12-15T16:18:13.713Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:01:43.850Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "rod-isokaze-4-53": {
       "asin": "B00T4954UY",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 13675,
       "fetchedAt": "2026-12-11T11:49:52.642Z",
-      "attemptedAt": "2026-12-15T16:18:20.640Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:01:48.984Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "line-pitbull4-04": {
       "asin": "B079M5QW7Q",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 826,
       "fetchedAt": "2026-12-14T10:14:00.516Z",
-      "attemptedAt": "2026-12-15T16:18:27.675Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:01:54.106Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "lure-jpm-3-glow": {
       "asin": "B00NXP6UM6",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": null,
       "fetchedAt": null,
-      "attemptedAt": "2026-12-15T16:18:34.412Z",
-      "error": "Product identity/selected ASIN did not match the catalog"
+      "attemptedAt": "2026-12-16T10:01:59.228Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "float-kit-ha176-m": {
       "asin": "B01GG5DBQM",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 433,
       "fetchedAt": "2026-12-11T11:50:13.476Z",
-      "attemptedAt": "2026-12-15T16:18:41.486Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:02:04.346Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "float-kit-ha176-l": {
       "asin": "B01GG5G17S",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 440,
       "fetchedAt": "2026-12-11T11:50:20.520Z",
-      "attemptedAt": "2026-12-15T16:18:48.646Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:02:09.466Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "burakuri-ve803-3": {
       "asin": "B002NP8ESK",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 457,
       "fetchedAt": "2026-12-11T11:50:27.442Z",
-      "attemptedAt": "2026-12-15T16:18:55.641Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:02:14.592Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "sliding-sinker-daiichi-8": {
       "asin": "B001HNKYFA",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 536,
       "fetchedAt": "2026-12-11T11:50:34.261Z",
-      "attemptedAt": "2026-12-15T16:19:02.548Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:02:19.718Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "sliding-sinker-daiichi-6": {
       "asin": "B000AR6VF6",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 455,
       "fetchedAt": "2026-12-11T11:50:41.149Z",
-      "attemptedAt": "2026-12-15T16:19:09.565Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:02:24.841Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "tenbin-jet-25": {
       "asin": "B000AQR33Q",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 677,
       "fetchedAt": "2026-12-11T11:50:47.970Z",
-      "attemptedAt": "2026-12-15T16:19:16.515Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:02:29.965Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "gandama-fujiwara-black": {
       "asin": "B01MFDG16V",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 1142,
       "fetchedAt": "2026-12-11T11:50:54.881Z",
-      "attemptedAt": "2026-12-15T16:19:23.450Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:02:35.085Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "hook-chinu-aa302-3-15": {
       "asin": "B00J3EV6O8",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 242,
       "fetchedAt": "2026-12-11T11:51:01.679Z",
-      "attemptedAt": "2026-12-15T16:19:30.366Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:02:40.210Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "rig-dozuki-d309-5": {
       "asin": "B07NVN1RCD",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 308,
       "fetchedAt": "2026-12-11T11:51:08.548Z",
-      "attemptedAt": "2026-12-15T16:19:37.227Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:02:45.333Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "rig-kago-ha240-7": {
       "asin": "B00J3BEY4K",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 928,
       "fetchedAt": "2026-12-11T11:51:15.271Z",
-      "attemptedAt": "2026-12-15T16:19:44.032Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:02:50.450Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "rig-uki-sabiki-ha230-8": {
       "asin": "B00D3RLNHQ",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 641,
       "fetchedAt": "2026-12-11T11:51:22.029Z",
-      "attemptedAt": "2026-12-15T16:19:50.886Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:02:55.575Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "rig-sayori-ha143-35": {
       "asin": "B01HT91DIC",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 750,
       "fetchedAt": "2026-12-11T11:51:28.857Z",
-      "attemptedAt": "2026-12-15T16:19:57.755Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:03:00.695Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "bait-power-isome-blue-thick": {
       "asin": "B004XV0MD2",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 572,
       "fetchedAt": "2026-12-11T11:51:35.788Z",
-      "attemptedAt": "2026-12-15T16:20:04.712Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:03:05.824Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "bait-oki-hard-m": {
       "asin": "B00LGDBWNO",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 1395,
       "fetchedAt": "2026-12-11T11:51:42.453Z",
-      "attemptedAt": "2026-12-15T16:20:11.499Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:03:10.942Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "rod-hechi-bjx270": {
       "asin": "B083QHVD81",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 15169,
       "fetchedAt": "2026-12-11T11:51:49.202Z",
-      "attemptedAt": "2026-12-15T16:20:18.268Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:03:16.061Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "leader-yamatoyo-15": {
       "asin": "B002NPJP5Q",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 390,
       "fetchedAt": "2026-12-11T11:51:56.017Z",
-      "attemptedAt": "2026-12-15T16:20:25.142Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:03:21.184Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "leader-yamatoyo-4": {
       "asin": "B002NPFKG4",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 439,
       "fetchedAt": "2026-12-11T11:52:02.821Z",
-      "attemptedAt": "2026-12-15T16:20:31.958Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:03:26.306Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "leader-yamatoyo-5": {
       "asin": "B002NPHMKQ",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 649,
       "fetchedAt": "2026-12-11T11:52:09.906Z",
-      "attemptedAt": "2026-12-15T16:20:39.047Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:03:31.437Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "lure-jps-20": {
       "asin": "B00JRT99KW",
       "currency": "JPY",
-      "status": "unavailable",
+      "status": "blocked",
       "price": null,
       "fetchedAt": null,
-      "attemptedAt": "2026-12-15T16:09:59.991Z",
-      "error": null
+      "attemptedAt": "2026-12-16T10:03:36.571Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "lure-rapala-cd9": {
       "asin": "B001NXC95M",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 1642,
       "fetchedAt": "2026-12-14T10:15:49.660Z",
-      "attemptedAt": "2026-12-15T16:20:46.048Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:03:41.695Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "lure-chinu-rise50": {
       "asin": "B08VMTLDPC",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 1155,
       "fetchedAt": "2026-12-11T11:52:30.406Z",
-      "attemptedAt": "2026-12-15T16:20:52.994Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:03:46.822Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "snap-owner-00": {
       "asin": "B000BSAWS6",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": null,
       "fetchedAt": null,
-      "attemptedAt": "2026-12-15T16:21:07.714Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:03:51.945Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "net-lsfc500": {
       "asin": "B0BDRL3VFK",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 8109,
       "fetchedAt": "2026-12-14T10:16:06.220Z",
-      "attemptedAt": "2026-12-15T16:21:14.746Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:03:57.074Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "cooler-minicool2-s650": {
       "asin": "B0GFL71WXV",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 4951,
       "fetchedAt": "2026-12-11T11:52:58.821Z",
-      "attemptedAt": "2026-12-15T16:21:21.553Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:04:02.203Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "reel-crest-lt2000": {
       "asin": "B089NLF95Y",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": null,
       "fetchedAt": null,
-      "attemptedAt": "2026-12-15T16:21:36.359Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:04:07.327Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "reel-crest-lt4000": {
       "asin": "B089N6JZJW",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": null,
       "fetchedAt": null,
-      "attemptedAt": "2026-12-15T16:21:51.193Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:04:12.453Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "pliers-staincore190": {
       "asin": "B08ZSM87SF",
@@ -521,8 +521,8 @@
       "status": "error",
       "price": 3999,
       "fetchedAt": "2026-12-11T11:53:35.233Z",
-      "attemptedAt": "2026-12-15T16:21:58.238Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:04:26.878Z",
+      "error": "Could not confirm the representative Tokyo delivery area"
     },
     "chum-amihime": {
       "asin": "B0711KFYX7",
@@ -530,179 +530,179 @@
       "status": "error",
       "price": 917,
       "fetchedAt": "2026-12-14T10:08:07.709Z",
-      "attemptedAt": "2026-12-15T16:22:05.083Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:04:49.077Z",
+      "error": "Could not confirm the representative Tokyo delivery area"
     },
     "rig-choi-k017-6": {
       "asin": "B003UDR7AU",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 440,
       "fetchedAt": "2026-12-14T10:08:14.774Z",
-      "attemptedAt": "2026-12-15T16:22:12.060Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:04:54.239Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "lure-riseblade-10": {
       "asin": "B0FHH5VNDR",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 950,
       "fetchedAt": "2026-12-14T10:08:21.624Z",
-      "attemptedAt": "2026-12-15T16:22:18.829Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:04:59.366Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "rig-choi-k017-10": {
       "asin": "B003B8G0D4",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 440,
       "fetchedAt": "2026-12-14T10:08:28.637Z",
-      "attemptedAt": "2026-12-15T16:22:25.662Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:05:04.490Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "rig-kago-ha240-9": {
       "asin": "B00J3BEZ0S",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 1006,
       "fetchedAt": "2026-12-14T10:08:35.650Z",
-      "attemptedAt": "2026-12-15T16:22:32.502Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:05:09.611Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "shock-surf-caster-3-12": {
       "asin": "B001HYAZF8",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 946,
       "fetchedAt": "2026-12-14T10:08:42.556Z",
-      "attemptedAt": "2026-12-15T16:22:39.359Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:05:14.737Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "rig-kisu-k001-7": {
       "asin": "B00I1AS2S8",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 157,
       "fetchedAt": "2026-12-14T10:08:49.418Z",
-      "attemptedAt": "2026-12-15T16:22:46.189Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:05:19.854Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "rig-karei-nt364-12": {
       "asin": "B002NPF8NO",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 861,
       "fetchedAt": "2026-12-14T10:08:56.229Z",
-      "attemptedAt": "2026-12-15T16:22:52.978Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:05:24.978Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "sinker-nasu-daiichi-5": {
       "asin": "B000AR6WIW",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 558,
       "fetchedAt": "2026-12-14T10:09:03.089Z",
-      "attemptedAt": "2026-12-15T16:23:07.653Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:05:30.107Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "sinker-nasu-daiichi-6": {
       "asin": "B000AR6WJ6",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 453,
       "fetchedAt": "2026-12-02T17:57:39.048Z",
-      "attemptedAt": "2026-12-15T16:23:14.517Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:05:35.227Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "swivel-nt-8": {
       "asin": "B007JJS21O",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 193,
       "fetchedAt": "2026-12-14T10:09:24.592Z",
-      "attemptedAt": "2026-12-15T16:23:21.294Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:05:40.356Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "bait-power-crab-black-m": {
       "asin": "B07FQ1SSGT",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 880,
       "fetchedAt": "2026-12-14T10:09:31.646Z",
-      "attemptedAt": "2026-12-15T16:23:28.331Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:05:45.573Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "bait-kibinago": {
       "asin": "B0F4D2TSNT",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 715,
       "fetchedAt": "2026-12-11T11:44:06.089Z",
-      "attemptedAt": "2026-12-15T16:23:34.977Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:05:50.694Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "hook-owner-maruseigo-13-3": {
       "asin": "B000AR25KG",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 169,
       "fetchedAt": "2026-12-14T10:09:43.746Z",
-      "attemptedAt": "2026-12-15T16:23:41.851Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:05:55.810Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "float-tachiuo-l3lg": {
       "asin": "B00V5M80ZY",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 2377,
       "fetchedAt": "2026-12-14T10:09:50.723Z",
-      "attemptedAt": "2026-12-15T16:23:48.779Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:06:00.933Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "rig-hokke-nb602-12": {
       "asin": "B00GAUW39K",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 534,
       "fetchedAt": "2026-12-14T10:09:57.493Z",
-      "attemptedAt": "2026-12-15T16:23:55.568Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:06:06.049Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "rig-hokkaido-hs556-6": {
       "asin": "B01M9FCUD7",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 501,
       "fetchedAt": "2026-12-11T11:44:33.434Z",
-      "attemptedAt": "2026-12-15T16:24:02.419Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:06:11.174Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "sinker-nasu25": {
       "asin": "B000AR6WMS",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 498,
       "fetchedAt": "2026-12-14T10:10:09.553Z",
-      "attemptedAt": "2026-12-15T16:24:09.250Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:06:16.290Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "cushion-toho-2200": {
       "asin": "B008ULQ9VA",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 313,
       "fetchedAt": "2026-12-11T11:44:47.014Z",
-      "attemptedAt": "2026-12-15T16:24:16.101Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:06:21.418Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "rig-kamasu-ha202-10": {
       "asin": "B0DTYDZ5KK",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 404,
       "fetchedAt": "2026-12-11T11:44:53.679Z",
-      "attemptedAt": "2026-12-15T16:24:22.922Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:06:26.539Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     },
     "rig-uki-sabiki-ha230-6": {
       "asin": "B00D3RLN62",
@@ -710,17 +710,17 @@
       "status": "error",
       "price": 881,
       "fetchedAt": "2026-12-11T11:45:00.610Z",
-      "attemptedAt": "2026-12-15T16:24:29.826Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:06:49.810Z",
+      "error": "Could not confirm the representative Tokyo delivery area"
     },
     "cooler-lighttrunk-s3200": {
       "asin": "B083WGRWJP",
       "currency": "JPY",
-      "status": "error",
+      "status": "blocked",
       "price": 12854,
       "fetchedAt": "2026-12-11T11:45:07.635Z",
-      "attemptedAt": "2026-12-15T16:24:36.838Z",
-      "error": "No unambiguous JPY purchase price found in the main product price area"
+      "attemptedAt": "2026-12-16T10:06:55.006Z",
+      "error": "Amazon access restricted (HTTP 200); no bypass attempted"
     }
   },
   "deliveryPostalCode": "100-0001"
